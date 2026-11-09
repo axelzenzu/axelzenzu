@@ -1,8 +1,13 @@
-- 👋 Hi, I’m @wiggywunka but I also go by Alex!
-- 👀 I’m interested in iOS, Mac, Windows, and Linux software development / tools.
-- 💞️ I’m in the process of learning, happy to try working together!
+# Hi there, I'm Alex! 👋
 
-<!---
-wiggywunka/wiggywunka is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Pronouns: **he/him/his**
+
+### About Me
+- **Currently Learning:** Swift & Python
+- **Skills & Tools:** Linux Administration, Static Web Development
+- **Languages:** English (US) 🇺🇸, Español (Mexicano) 🇲🇽
+- **Open to Collaborating:** I'm actively learning and am open to collaboration! 😊
+
+---
+
+📫 **Find Me:** [@axelzenzu](https://githufb.com/axelzenzu) [🦋 Social](https://bsky.app/@axelzenzu.com)
