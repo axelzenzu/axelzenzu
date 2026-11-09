@@ -10,4 +10,4 @@ Pronouns: **he/him/his**
 
 ---
 
-📫 **Find Me:** [@axelzenzu](https://githufb.com/axelzenzu) [🦋 Social](https://bsky.app/@axelzenzu.com)
+📫 **Find Me:** [@axelzenzu](https://github.com/axelzenzu)|  [🦋 Bluesky](https://bsky.app/profile/axelzenzu.com) | [My Website](https://axelzenzu.com)
