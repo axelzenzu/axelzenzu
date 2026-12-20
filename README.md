@@ -1,13 +1,13 @@
 # Hi there, I'm Alex! 👋
+_Pronouns: he/him._
 
-**IT Support Technician** in Fontana, California — Linux, networking & hardware repair. Pronouns: he/him.
+**IT Support Technician** based in the Inland Empire, California — Linux, networking & hardware repair.
 
 ### About Me
-- 🔧 Keeping a small business's computers, printers, email, and website running since 2020
-- 🐧 Linux user since 2010 — Debian/Ubuntu and Fedora, plus a two-node Proxmox homelab
-- 📡 Currently studying for the **CCNA** (in progress)
-- 🛠️ Recent work: recovered data from a fire-damaged DVR, migrated office PCs to Ubuntu, built diecutdirect.com
-- 🌐 Languages: English (US) 🇺🇸, Español (Mexicano) 🇲🇽
+-  Handling general tech support needs in a small business since 2016
+-  Linux user since 2010 — Debian/Ubuntu and Fedora, plus a two-node Proxmox homelab
+-  Currently studying for the **CCNA** (in progress)
+-  Languages: English (US) 🇺🇸, Español (Mexicano) 🇲🇽
 
 ### Skills & Tools
 Linux Administration · Networking · Proxmox · Hardware Repair · HTML/CSS · Java · Git
