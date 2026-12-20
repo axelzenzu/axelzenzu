@@ -1,13 +1,15 @@
 # Hi there, I'm Alex! 👋
 
-Pronouns: **he/him/his**
+**IT Support Technician** in Fontana, California — Linux, networking & hardware repair. Pronouns: he/him.
 
 ### About Me
-- **Currently Learning:** Swift & Python
-- **Skills & Tools:** Linux Administration, Static Web Development
-- **Languages:** English (US) 🇺🇸, Español (Mexicano) 🇲🇽
-- **Open to Collaborating:** I'm actively learning and am open to collaboration! 😊
+- 🔧 Keeping a small business's computers, printers, email, and website running since 2020
+- 🐧 Linux user since 2010 — Debian/Ubuntu and Fedora, plus a two-node Proxmox homelab
+- 📡 Currently studying for the **CCNA** (in progress)
+- 🛠️ Recent work: recovered data from a fire-damaged DVR, migrated office PCs to Ubuntu, built diecutdirect.com
+- 🌐 Languages: English (US) 🇺🇸, Español (Mexicano) 🇲🇽
 
----
+### Skills & Tools
+Linux Administration · Networking · Proxmox · Hardware Repair · HTML/CSS · Java · Git
 
-📫 **Find Me:** [@axelzenzu](https://github.com/axelzenzu) |  [🦋 Bluesky](https://bsky.app/profile/axelzenzu.com) | [My Website](https://axelzenzu.com)
+📫 **Find Me:** [My Website](https://axelzenzu.com) | [LinkedIn](https://www.linkedin.com/in/axelzenzu) | [🦋 Bluesky](https://bsky.app/profile/axelzenzu.com)
